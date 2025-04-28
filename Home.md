@@ -1,1 +1,3 @@
-Welcome to the jubilant-fortnight wiki!
+# Documentation Index
+
+- [Api](./api)
